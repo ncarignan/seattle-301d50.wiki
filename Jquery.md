@@ -1,0 +1,1 @@
+Jquery was fun $() can be a getter or setter thats wicked
